@@ -1,13 +1,12 @@
 Welcome to the Coffee-Machine-App wiki!
 
-[Development-Environment](https://github.com/Neeraj2K18/Advance-Coffee-Machine-App/wiki/Development-Environment)
-[Development Environment] (Development Environment)
+
 
 <!-- TABLE OF CONTENTS -->
   <summary><h2 style="display: inline-block">Table of Contents</h2></summary>
   <ol>
     <li>
-      <a href="#Development Environment">About The Project</a>
+      [Development-Environment](https://github.com/Neeraj2K18/Advance-Coffee-Machine-App/wiki/Development-Environment)
       <ul>
         <li><a href="#built-with">Built With</a></li>
       </ul>
