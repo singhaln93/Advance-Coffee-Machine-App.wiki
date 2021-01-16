@@ -14,7 +14,7 @@ Welcome to the Coffee-Machine-App wiki!
       </ul>
     </li>
     <li>
-      <a href="https://github.com/Neeraj2K18/Advance-Coffee-Machine-App/wiki/Dev-Documentation">Dev Documentation/a>
+      <a href="https://github.com/Neeraj2K18/Advance-Coffee-Machine-App/wiki/Dev-Documentation">Dev Documentation</a>
     </li>
     <li><a href="#usage">Usage</a></li>
     <li><a href="#roadmap">Roadmap</a></li>
