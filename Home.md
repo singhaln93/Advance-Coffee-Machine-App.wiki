@@ -1,7 +1,6 @@
 Welcome to the Coffee-Machine-App wiki!
 
-
-Development Environment
+[Development Environment](#Development Environment)
 
 <!-- TABLE OF CONTENTS -->
   <summary><h2 style="display: inline-block">Table of Contents</h2></summary>
