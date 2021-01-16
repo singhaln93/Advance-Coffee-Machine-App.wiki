@@ -4,17 +4,17 @@ Welcome to the Coffee-Machine-App wiki!
   <summary><h2 style="display: inline-block">Table of Contents</h2></summary>
   <ol>
     <li>
-      <a href="https://github.com/Neeraj2K18/Advance-Coffee-Machine-App/wiki/Development-Environment">Development-Environment</a>
+      <a href="https://github.com/Neeraj2K18/Advance-Coffee-Machine-App/wiki/About-the-Project">About The Project</a>
+    </li>
+    <li>
+      <a href="https://github.com/Neeraj2K18/Advance-Coffee-Machine-App/wiki/Getting-Started">Getting Started</a>
       <ul>
-        <li><a href="https://github.com/Neeraj2K18/Advance-Coffee-Machine-App/wiki/Development-Environment">Development-Environment</a></li>
+        <li><a href="https://github.com/Neeraj2K18/Advance-Coffee-Machine-App/wiki/Getting-Started#prerequisites">Prerequisites</a></li>
+        <li><a href="https://github.com/Neeraj2K18/Advance-Coffee-Machine-App/wiki/Getting-Started#dev-environment-installation">Dev Environment Installation</a></li>
       </ul>
     </li>
     <li>
-      <a href="#getting-started">Getting Started</a>
-      <ul>
-        <li><a href="#prerequisites">Prerequisites</a></li>
-        <li><a href="#installation">Installation</a></li>
-      </ul>
+      <a href="https://github.com/Neeraj2K18/Advance-Coffee-Machine-App/wiki/Dev-Documentation">Dev Documentation/a>
     </li>
     <li><a href="#usage">Usage</a></li>
     <li><a href="#roadmap">Roadmap</a></li>
